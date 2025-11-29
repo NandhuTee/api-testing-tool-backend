@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+.env
+
+# build
+dist/
+build/
+
+# IDE files
+.vscode/
+.DS_Store
